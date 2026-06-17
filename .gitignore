@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Extra secret safety (never commit keys/tokens)
+*.key
+*.local
+secrets*.json
+.vercel
